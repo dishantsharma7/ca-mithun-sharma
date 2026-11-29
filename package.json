@@ -1,0 +1,27 @@
+{
+  "name": "mithun-sharma-associates",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Website for Mithun Sharma & Associates, Chartered Accountants, Jammu",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
