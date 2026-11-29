@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ca-mithun-sharma.vercel.app/sitemap.xml
+Sitemap: https://camithunsharma.vercel.app/sitemap.xml

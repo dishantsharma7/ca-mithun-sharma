@@ -144,17 +144,16 @@ Every push to `main` then redeploys production; pull requests get preview URLs.
 
 ### 3. Domain
 
-Vercel will assign `https://ca-mithun-sharma.vercel.app` if it is available. If it
-assigns a different hostname, update the absolute URLs once (they are all the same
-string):
+The site is live at **https://camithunsharma.vercel.app**. The absolute URLs are built
+from that host:
 
 - `index.html` — canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD (`url`, `@id`, `image`)
 - `public/robots.txt` — `Sitemap:` line
 - `public/sitemap.xml` — `<loc>`
 
-Then add a custom domain in **Vercel → Settings → Domains**. Keeping the canonical
-aligned with the live domain matters for search; tell me the final URL and I will
-update it in one pass.
+If you add a custom domain in **Vercel → Settings → Domains**, update those strings to
+the new host (11 occurrences in `index.html`, one each in robots and sitemap) so the
+canonical stays aligned with the live domain.
 
 ### Notes
 
